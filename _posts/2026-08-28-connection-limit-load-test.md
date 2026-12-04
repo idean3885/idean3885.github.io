@@ -187,7 +187,7 @@ HTTP/2 는 한 커넥션 안에서 스트림을 나눠 동시에 실어 보내�
 회차는 구성마다 하나이고 반복 측정이 없습니다.
 
 전체 측정 설계와 gRPC 를 포함한 9개 지표 비교는 [MSA 는 왜 gRPC 를 쓰는가](/posts/grpc-vs-rest-msa-adoption/) 에 있습니다.
-측정 코드는 [grpc-vs-rest-lab](https://github.com/idean3885/grpc-vs-rest-lab) 에 정리해 두었습니다.
+측정 코드는 [grpc-vs-rest](https://github.com/backend-experiments/grpc-vs-rest) 에 정리해 두었습니다.
 
 > 이 글은 Claude와 함께 작업했습니다.
 {: .prompt-info }
