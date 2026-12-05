@@ -274,7 +274,7 @@ DB 가 없어 프로토콜 오버헤드의 상한을 본 셈입니다.
 커넥션 회차의 풀 1개는 실무 설정이 아닙니다.
 그래서 절대 처리량을 인용하지 않고 배수만 씁니다.
 
-더 자세한 내용은 [grpc-vs-rest-lab](https://github.com/idean3885/grpc-vs-rest-lab) 에 정리해 두었습니다.
+더 자세한 내용은 [grpc-vs-rest](https://github.com/backend-experiments/grpc-vs-rest) 에 정리해 두었습니다.
 
 > 이 글은 Claude와 함께 작업했습니다.
 {: .prompt-info }
