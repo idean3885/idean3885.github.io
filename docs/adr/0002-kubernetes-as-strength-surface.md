@@ -2,7 +2,9 @@
 
 ## Status
 
-Accepted (2026-05-15)
+Superseded by ADR-0009 (2026-12-09)
+
+최초 Accepted (2026-05-15). 학습 주제가 쿠버네티스 밖으로 넓어져, 학습 글은 TIL › Kubernetes 로 옮겼다.
 
 ## Context
 

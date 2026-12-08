@@ -2,7 +2,7 @@
 title: "Kubernetes 마스터 노드 재기동 시 사용자 파드 네트워크가 중단되지 않는 이유"
 date: 2026-05-15 11:20:00 +0900
 last_modified_at: 2026-07-15 18:42:00 +0900
-categories: [기술 노하우, Kubernetes]
+categories: [TIL, Kubernetes]
 tags: [kubernetes, kube-proxy, control-plane, ha, daemonset, devops]
 description: "쿠버네티스 마스터 노드 재기동이 사용자 트래픽을 끊지 않는 이유를 컨트롤 플레인 HA와 데이터 플레인 자립으로 설명합니다."
 ---
