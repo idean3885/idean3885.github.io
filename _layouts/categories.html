@@ -36,9 +36,22 @@ layout: page
   </div>
 </div>
 
+<!-- Top-level order: _data/category_order.yml first, the rest by name (ADR-0009) -->
+{% assign ordered_names = '' | split: '' %}
+{% for name in site.data.category_order %}
+  {% if site.categories[name] %}
+    {% assign ordered_names = ordered_names | push: name %}
+  {% endif %}
+{% endfor %}
 {% for category in sort_categories %}
-  {% assign category_name = category | first %}
-  {% assign posts_of_category = category | last %}
+  {% assign name = category | first %}
+  {% unless ordered_names contains name %}
+    {% assign ordered_names = ordered_names | push: name %}
+  {% endunless %}
+{% endfor %}
+
+{% for category_name in ordered_names %}
+  {% assign posts_of_category = site.categories[category_name] %}
   {% assign first_post = posts_of_category | first %}
 
   {% if category_name == first_post.categories[0] %}

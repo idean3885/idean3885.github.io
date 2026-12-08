@@ -1,6 +1,6 @@
 # blog.idean.me
 
-기술, 방법론, 그리고 성장의 기록
+백엔드 개발자의 일·공부 기록
 
 블로그: <https://blog.idean.me>
 
