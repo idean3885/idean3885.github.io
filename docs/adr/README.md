@@ -71,3 +71,4 @@ Accepted (YYYY-MM-DD)
 | [0007](0007-keep-category-for-externally-linked-nest.md) | 외부 고정 링크된 카테고리는 1편이어도 유지 (0004 예외) | Accepted | 2026-09-20 |
 | [0008](0008-categories-overview-as-directory.md) | 카테고리 개요 페이지는 이름과 개수만 보여 줌 | Accepted | 2026-11-18 |
 | [0009](0009-categories-by-post-nature-and-til.md) | 상위 카테고리를 글의 성격으로 나누고 TIL 을 신설 (0002 대체) | Accepted | 2026-12-09 |
+| [0010](0010-til-multiple-learnings-and-title.md) | TIL 은 여러 배움을 한 편에 모으고 제목은 배운 것으로 씀 (0009 결정 7 보완) | Accepted | 2026-12-14 |
