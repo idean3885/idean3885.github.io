@@ -74,7 +74,8 @@ values 에 고정해 둔 클래스 때문에 인그레스가 오류 없이 주�
 ### 게이트웨이 · 관측 신호 (1 · 2절)
 
 - Spring Boot 4.0 소스, `OtlpTracingConfigurations` (트레이스 전송기 생성 조건)
-- Micrometer 소스, `OtlpMeterRegistry.publish`
+- Spring Boot 4.0 소스, `OtlpMetricsExportAutoConfiguration` (메트릭 전송 기본 켜짐)
+- Micrometer 소스, `OtlpMeterRegistry.publish` · `OtlpConfig.url` (기본 전송 주소)
 - [APISIX: Architecture](https://apisix.apache.org/docs/apisix/architecture-design/apisix/)
 - [nginx: ngx_http_log_module](https://nginx.org/en/docs/http/ngx_http_log_module.html) (로그 기록 시점 · 버퍼)
 
